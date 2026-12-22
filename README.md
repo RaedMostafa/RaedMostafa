@@ -9,8 +9,8 @@ Welcome to my data portfolio! Here, I document a summary of my projects in the d
 📚 Projects
 
 Explore my SQL case studies and projects in my [Portfoilo](https://github.com/RaedMostafa/Portfolio-Guide)
-🛠️ Tools
 
+🛠️ Tools
 Language: SQL, Python
 Database: Google BigQuery, PostgreSQL, MySQL
 Visualization: Power BI
