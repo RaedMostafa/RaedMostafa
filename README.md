@@ -1,51 +1,21 @@
 # 📁 Raed's Portfolio
 
+<img width="2056" height="765" alt="Ra’ed Mostafa_ Audit and Analytics Insights" src="https://github.com/user-attachments/assets/1307a032-3eae-4783-80c9-c911e5199594" />
+
+
+Hello, I'm Ra'ed! A data analyst with a background in auditing, accounting and finance. I combine SQL and analytics with an understanding of how the numbers behind a business actually work.
 Welcome to my data portfolio! Here, I document a summary of my projects in the data field.
 
-## 📑 Table of Contents
+📚 Projects
 
-- [SQL](#sql)
-- [Python](#python)
-- [Power BI](#powerbi)
+Explore my SQL case studies and projects in my portfolio.
 
----
+🛠️ Tools
 
+Language: SQL, Python
+Database: Google BigQuery, PostgreSQL, MySQL
+Visualization: Power BI
+Spreadsheet: Excel, Google Sheets
 
-## SQL
-
-| Project Link | Area of Analysis | Project Description |
-|:---:|:---:|---|
-| [🧩 Credit Card Fraud analysis](https://github.com/username/repo) | e.g. Data analysis, data cleaning | Description. |
-| [🏥 Project Name](https://github.com/username/repo) | e.g. Health analysis | Description. |
-| [🦠 Project Name](https://github.com/username/repo) | e.g. Data cleaning, data analysis | Description. |
-
----
-
-## Python
-
-| Project Link | Area | Project Description | Libraries |
-|:---:|:---:|---|:---:|
-| [📘 Project Name](https://github.com/username/repo) | Programming | Description. | - |
-| [🎬 Project Name](https://github.com/username/repo) | Data wrangling & EDA | Description. | pandas, matplotlib |
-| [⛽ Project Name](https://github.com/username/repo) | EDA | Description. | pandas, matplotlib |
-| [🍷 Project Name](https://github.com/username/repo) | Data wrangling & EDA | Description. | pandas, matplotlib |
-| [🌡️ Project Name](https://github.com/username/repo) | Time-series analysis | Description. | pandas, matplotlib |
-| [🛒 Project Name](https://github.com/username/repo) | EDA | Description. | pandas, matplotlib, seaborn |
-
----
-
-## PowerBI
-
-| Project Link | Project Description | Dashboard Link |
-|:---:|---|:---:|
-| [🦄 Project Name](https://github.com/username/repo) | Description. | [Dashboard](https://public.tableau.com/your-link) |
-| [🦠 Project Name](https://github.com/username/repo) | Description. | [Dashboard](https://public.tableau.com/your-link) |
-
----
-
-## Guides
-
-### 📚 SQL Resources
-
-- [Resource name](https://link.com)
-- [Resource name](https://link.com)
+👋🏻 Connect with Me
+[Linkedin](https://www.linkedin.com/in/ra-ed-mostafa-489a8b186/)
