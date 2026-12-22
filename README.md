@@ -8,7 +8,7 @@ Welcome to my data portfolio! Here, I document a summary of my projects in the d
 
 📚 Projects
 
-Explore my SQL case studies and projects in my [Linkedin](https://www.linkedin.com/in/ra-ed-mostafa-489a8b186/)
+Explore my SQL case studies and projects in my [Portfoilo](https://github.com/RaedMostafa/Portfolio-Guide)
 🛠️ Tools
 
 Language: SQL, Python
